@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
-<title>AlexDM — 习惯追踪</title>
+<title>DayMark — 习惯追踪</title>
 <style>
 /* ═══════════════════════════════════════════════════════════════════
-   AlexDM — Apple Design System Token Bindings
+   DayMark — Apple Design System Token Bindings
    ═══════════════════════════════════════════════════════════════════ */
 :root {
   /* Surface */
@@ -666,8 +666,8 @@ body::after{
 <div id="app">
   <!-- Top Nav -->
   <div class="topnav" id="topnav">
-    <div class="topnav-brand">Alex<span>DM</span></div>
-    <div class="topnav-avatar">A</div>
+    <div class="topnav-brand">Day<span>Mark</span></div>
+    <div class="topnav-avatar">D</div>
   </div>
 
   <!-- Screens -->
@@ -789,7 +789,7 @@ body::after{
 
 <script>
 /* ═══════════════════════════════════════════════════════════════════
-   AlexDM — Application Logic
+   DayMark — Application Logic
    ═══════════════════════════════════════════════════════════════════ */
 
 /* ── SVG Icon Library ─────────────────────────────────────────── */
@@ -826,8 +826,8 @@ const ICON_BG = {
 };
 
 /* ── Data Layer (localStorage) with error resilience ──────────── */
-const STORAGE_KEY_HABITS = 'alexdm_habits';
-const STORAGE_KEY_CHECKS = 'alexdm_checks';
+const STORAGE_KEY_HABITS = 'daymark_habits';
+const STORAGE_KEY_CHECKS = 'daymark_checks';
 let _storageAvailable = null;
 
 function isStorageAvailable(){
@@ -1407,7 +1407,7 @@ window.addEventListener('scroll',()=>{
   topnavEl.classList.toggle('scrolled',window.scrollY>10);
 });
 
-console.log('AlexDM ready — 习惯追踪器已就绪');
+console.log('DayMark ready — 习惯追踪器已就绪');
 </script>
 </body>
 </html>

@@ -26,17 +26,13 @@
 
 **DayMark** is a habit tracker powered by Apple VisionOS design language — born as a high-fidelity HTML prototype, evolved into a native Kotlin Android app. Liquid glass effects, Feather icons, and fluid animations make daily check-in a delight.
 
-> 🎯 **Built by a high school student** — proving that great design and solid engineering can come from anywhere.
->
-> 🎯 **高中生独立开发** — 证明好设计与扎实工程可以来自任何地方。
-
 ---
 
 ## 🖼️ 预览 | Preview
 
 ```
 ┌──────────────────────────────────────┐
-│              AlexDM                   │
+│              DayMark                  │
 │  ┌────────────────────────────────┐  │
 │  │         星期三                   │  │
 │  │      2026年7月11日              │  │
@@ -219,19 +215,9 @@ DayMark 遵循 Apple VisionOS 设计规范：
 
 ---
 
-## 👤 作者 | Author
-
-**zxiangming221-byte** — 2026 届高中生 · AI 开发爱好者
-
-- 🏫 洪湖市高二学生
-- 🤖 兴趣：AI 自动化工程 · AI Agent · AI 硬件
-- 🚀 目标：一人公司 / 独立开发者
-
----
-
 ## 📄 许可证 | License
 
-MIT © 2026 zxiangming221-byte
+MIT
 
 ---
 
